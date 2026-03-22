@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Opcional: Se quiser adicionar customizações específicas de fonte ou cores,
+   você faz isso usando a diretiva @theme no v4 */
+@theme {
+  --color-brand-purple: #a855f7;
+  --color-brand-pink: #ec4899;
+}
+
+body {
+  background-color: black;
+  color: white;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
